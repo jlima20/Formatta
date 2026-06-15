@@ -1,15 +1,24 @@
 # ROADMAP - Formatta
 
+Este documento descreve o planejamento de desenvolvimento do Formatta.
+
+As tarefas poderão ser alteradas, adicionadas ou removidas conforme a evolução do projeto e das necessidades identificadas durante o desenvolvimento.
+
+---
+
 ## Sprint 0 - Planejamento e Arquitetura
 
-- [x] Criar repositório
+- [x] Definir nome provisório
+- [x] Criar repositório Git
 - [x] Criar README.md
 - [x] Criar ROADMAP.md
 - [x] Criar DATABASE.md
 - [x] Criar CHANGELOG.md
 - [x] Criar DECISIONS.md
-- [ ] Definir MVP
-- [ ] Definir stack
+- [x] Definir MVP
+- [x] Definir stack
+
+- [ ] Definir escopo do produto
 - [ ] Definir arquitetura
 - [ ] Definir padrões de nomenclatura
 - [ ] Modelar banco de dados
@@ -21,44 +30,50 @@
 
 - [ ] Criar projeto Laravel
 - [ ] Configurar PostgreSQL
-- [ ] Configurar ambiente
-- [ ] Criar primeiras migrations
+- [ ] Configurar ambiente de desenvolvimento
+- [ ] Criar estrutura inicial do banco de dados
+- [ ] Configurar estrutura inicial do projeto
 
 ---
 
 ## Sprint 2 - Autenticação
 
-- [ ] Cadastro
-- [ ] Login
+- [ ] Cadastro de usuários
+- [ ] Login de usuários
 - [ ] Logout
 - [ ] Recuperação de senha
-- [ ] Perfil
+- [ ] Perfil do usuário
+- [ ] Proteção de rotas
 
 ---
 
 ## Sprint 3 - Dashboard
 
-- [ ] Dashboard
-- [ ] Histórico
-- [ ] Navegação
+- [ ] Dashboard principal
+- [ ] Layout base da aplicação
+- [ ] Menu de navegação
+- [ ] Histórico de documentos
 
 ---
 
 ## Sprint 4 - Gerador de Modelos ABNT
 
-- [ ] Seleção do tipo
-- [ ] Formulário
-- [ ] Gerar documento
-- [ ] Download
+- [ ] Seleção do tipo de documento
+- [ ] Formulário de preenchimento
+- [ ] Geração automática do documento
+- [ ] Download do documento
+- [ ] Registro no histórico
 
 ---
 
 ## Sprint 5 - Formatação Automática
 
-- [ ] Upload
-- [ ] Leitura do documento
-- [ ] Aplicação das regras
-- [ ] Download
+- [ ] Upload de documento
+- [ ] Leitura do arquivo
+- [ ] Aplicação das regras ABNT
+- [ ] Geração do documento formatado
+- [ ] Download do documento
+- [ ] Registro no histórico
 
 ---
 
@@ -66,26 +81,46 @@
 
 - [ ] Comparação lado a lado
 - [ ] Destaque das alterações
+- [ ] Visualização das correções realizadas
 
 ---
 
 ## Sprint 7 - Relatório ABNT
 
+- [ ] Geração de relatório
 - [ ] Nota de conformidade
-- [ ] Sugestões
+- [ ] Identificação de problemas
+- [ ] Sugestões de melhoria
 
 ---
 
-## Sprint 8 - IA
+## Sprint 8 - Recursos Inteligentes
 
 - [ ] Análise estrutural
-- [ ] Referências
-- [ ] Citações
+- [ ] Análise de referências
+- [ ] Análise de citações
+- [ ] Recomendações inteligentes
 
 ---
 
 ## Sprint 9 - Plataforma Comercial
 
-- [ ] Planos
-- [ ] Pagamentos
+- [ ] Plano gratuito
+- [ ] Plano Premium
+- [ ] Integração com pagamentos
 - [ ] Área administrativa
+- [ ] Estatísticas de utilização
+
+---
+
+## Sprint 10 - Segurança e Qualidade
+
+- [ ] Validação de entradas
+- [ ] Proteção contra SQL Injection
+- [ ] Proteção contra XSS
+- [ ] Proteção contra CSRF
+- [ ] Controle de permissões
+- [ ] Tratamento de erros
+- [ ] Sistema de logs
+- [ ] Testes
+
