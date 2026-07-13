@@ -18,7 +18,7 @@ As tarefas poderão ser alteradas, adicionadas ou removidas conforme a evoluçã
 - [x] Definir MVP
 - [x] Definir stack
 
-- [ ] Definir escopo do produto
+- [x] Definir escopo do produto
 - [ ] Definir arquitetura
 - [ ] Definir padrões de nomenclatura
 - [ ] Modelar banco de dados
