@@ -39,27 +39,39 @@ O projeto está sendo desenvolvido com foco em organização, escalabilidade e e
 
 - Visual Studio Code (VS Code)
 
-## Funcionalidades previstas
-
-- Autenticação de usuários;
-- Dashboard;
-- Geração de modelos acadêmicos;
-- Formatação automática de documentos;
-- Histórico de documentos;
-- Relatórios de conformidade;
-- Comparação de alterações;
-- Recursos inteligentes baseados em IA (futuramente).
-
 ## MVP
 
 A primeira versão do Formatta terá como foco disponibilizar as seguintes funcionalidades:
 
-- Cadastro e login de usuários
-- Dashboard
-- Geração de modelos ABNT
-- Histórico de documentos
-- Formatação automática de documentos
+- Cadastro e login de usuários;
+- Dashboard;
+- Geração de modelos ABNT;
+- Upload de documentos (.docx);
+- Formatação automática conforme as normas ABNT;
+- Download do documento formatado;
+- Histórico de documentos processados.
+
+## Funcionalidades futuras
+
+- Recuperação de senha e perfil do usuário;
+- Relatórios de conformidade;
+- Comparação visual de alterações;
+- Correção automática de referências e citações;
+- Recursos inteligentes baseados em IA;
+- Modelos específicos para universidades;
+- Área Premium.
+
+## Documentação
+
+Toda a documentação do projeto está na pasta [`Docs`](Docs):
+
+- [`SCOPE.md`](Docs/SCOPE.md): escopo do produto (referência principal para o MVP);
+- [`PRODUCT.md`](Docs/PRODUCT.md): visão de produto;
+- [`ROADMAP.md`](Docs/ROADMAP.md): planejamento por sprints;
+- [`DATABASE.md`](Docs/DATABASE.md): modelagem do banco de dados;
+- [`DECISIONS.md`](Docs/DECISIONS.md): decisões técnicas e arquiteturais;
+- [`CHANGELOG.md`](Docs/CHANGELOG.md): histórico de alterações.
 
 ## Status
 
-Em desenvolvimento.
+Em desenvolvimento (fase de planejamento e arquitetura).

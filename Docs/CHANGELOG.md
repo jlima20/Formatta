@@ -2,13 +2,30 @@
 
 Este documento registra as principais alterações realizadas no projeto ao longo do seu desenvolvimento.
 
----
+## v0.0.2 - 25-11-2026
+
+### Alterado
+
+- README.md e PRODUCT.md: MVP alinhado ao SCOPE.md (inclusão de upload de `.docx` e download do documento formatado);
+- ROADMAP.md: reorganizado com critérios de pronto, prova de conceito de formatação na Sprint 1, Sprint 2 enxuta e Sprint 10 como revisão final;
+- DECISIONS.md: registro das decisões de revisão da documentação.
+
+### Adicionado
+
+- Critérios de pronto no ROADMAP.md (validação, proteções do Laravel, testes e registro de alterações);
+- Prova de conceito da formatação de `.docx` na Sprint 1;
+- Previsão do documento de regras ABNT (`ABNT_RULES.md`);
+- Etapa de definição da política de armazenamento de arquivos antes do upload (Sprint 5).
+
+### Removido
+
+- Recuperação de senha e perfil do usuário da Sprint 2 (movidos para o backlog pós-MVP).
 
 ## v0.0.1
 
 ### Adicionado
 
 - Criação do repositório do projeto;
-- Estrutura inicial da documentação
+- Estrutura inicial da documentação;
 - Definição inicial do MVP;
 - Definição inicial da stack de tecnologias.
