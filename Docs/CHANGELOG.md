@@ -2,6 +2,18 @@
 
 Este documento registra as principais alterações realizadas no projeto ao longo do seu desenvolvimento.
 
+## v0.0.3 - 25-11-2026
+
+### Adicionado
+
+- Modelagem inicial do banco de dados no DATABASE.md (tabelas `users`, `document_types` e `documents`);
+- Padrões de nomenclatura (código em inglês, interface e documentação em português);
+- Novas decisões de modelagem registradas no DECISIONS.md.
+
+### Alterado
+
+- ROADMAP.md: itens "Definir padrões de nomenclatura" e "Modelar banco de dados" concluídos.
+
 ## v0.0.2 - 25-11-2026
 
 ### Alterado

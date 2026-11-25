@@ -66,3 +66,23 @@ Será criado o `ABNT_RULES.md`, com cada regra que o sistema aplicará e o valor
 A política de armazenamento e descarte dos documentos enviados pelos usuários (onde ficam, por quanto tempo e como são apagados) será definida antes da implementação do upload, na Sprint 5.
 
 **Motivo:** os documentos podem conter trabalhos inéditos, e o tratamento deles precisa respeitar a LGPD.
+
+## 25-11-2026 (modelagem)
+
+### Nomenclatura em inglês
+
+Tabelas, colunas, classes e variáveis serão nomeadas em inglês. A interface e a documentação permanecem em português.
+
+**Motivo:** consistência com as convenções do Laravel e do Eloquent, evitando mistura de idiomas no código.
+
+### Histórico dentro da tabela `documents`
+
+O histórico de documentos processados será a própria tabela `documents`, sem tabela separada.
+
+**Motivo:** no MVP, cada documento já representa uma entrada de histórico, e isso evita duplicação de dados.
+
+### Valores controlados por enum no PHP, não no banco
+
+As colunas `source` e `status` serão `string` no PostgreSQL, com os valores validados por enum no PHP.
+
+**Motivo:** alterar um enum nativo do PostgreSQL em migrations é mais trabalhoso do que alterar valores controlados pela aplicação.

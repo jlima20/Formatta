@@ -28,8 +28,8 @@ Uma funcionalidade só é considerada concluída quando:
 - [x] Definir stack
 - [x] Definir escopo do produto
 - [ ] Definir arquitetura
-- [ ] Definir padrões de nomenclatura
-- [ ] Modelar banco de dados (primeiro modelo cobrindo apenas o MVP)
+- [x] Definir padrões de nomenclatura
+- [x] Modelar banco de dados (primeiro modelo cobrindo apenas o MVP)
 - [ ] Definir identidade visual inicial
 
 ## Sprint 1 - Estrutura do Projeto e Prova de Conceito
