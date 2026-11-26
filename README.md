@@ -71,6 +71,7 @@ Toda a documentação do projeto está na pasta [`Docs`](Docs):
 - [`DATABASE.md`](Docs/DATABASE.md): modelagem do banco de dados;
 - [`DECISIONS.md`](Docs/DECISIONS.md): decisões técnicas e arquiteturais;
 - [`CHANGELOG.md`](Docs/CHANGELOG.md): histórico de alterações.
+- [`BRAND.md`](Docs/BRAND.md): identidade visual.
 
 ## Status
 

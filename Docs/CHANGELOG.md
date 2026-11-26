@@ -2,6 +2,17 @@
 
 Este documento registra as principais alterações realizadas no projeto ao longo do seu desenvolvimento.
 
+## v0.0.4 - 26-11-2026
+
+### Adicionado
+
+- Identidade visual inicial (`BRAND.md`) e símbolo do logo (`assets/logo-symbol.svg`);
+- Decisões de arquitetura e de identidade visual registradas no DECISIONS.md.
+
+### Alterado
+
+- ROADMAP.md: Sprint 0 concluída (itens "Definir arquitetura" e "Definir identidade visual inicial").
+
 ## v0.0.3 - 25-11-2026
 
 ### Adicionado

@@ -27,10 +27,10 @@ Uma funcionalidade só é considerada concluída quando:
 - [x] Definir MVP
 - [x] Definir stack
 - [x] Definir escopo do produto
-- [ ] Definir arquitetura
+- [x] Definir arquitetura
 - [x] Definir padrões de nomenclatura
 - [x] Modelar banco de dados (primeiro modelo cobrindo apenas o MVP)
-- [ ] Definir identidade visual inicial
+- [x] Definir identidade visual inicial
 
 ## Sprint 1 - Estrutura do Projeto e Prova de Conceito
 
@@ -40,9 +40,9 @@ Uma funcionalidade só é considerada concluída quando:
 - Criar estrutura inicial do banco de dados
 - Configurar estrutura inicial do projeto
 - Prova de conceito da formatação de `.docx`:
-  - Avaliar bibliotecas para leitura e escrita de `.docx` em PHP
-  - Abrir um `.docx`, aplicar margens, fonte e espaçamento e salvar um novo arquivo
-  - Registrar o resultado e a biblioteca escolhida no `DECISIONS.md`
+- Avaliar bibliotecas para leitura e escrita de `.docx` em PHP
+- Abrir um `.docx`, aplicar margens, fonte e espaçamento e salvar um novo arquivo
+- Registrar o resultado e a biblioteca escolhida no `DECISIONS.md`
 - Iniciar o documento de regras ABNT (`ABNT_RULES.md`), listando cada regra e o valor esperado
 
 ## Sprint 2 - Autenticação

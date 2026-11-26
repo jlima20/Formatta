@@ -86,3 +86,31 @@ O histórico de documentos processados será a própria tabela `documents`, sem 
 As colunas `source` e `status` serão `string` no PostgreSQL, com os valores validados por enum no PHP.
 
 **Motivo:** alterar um enum nativo do PostgreSQL em migrations é mais trabalhoso do que alterar valores controlados pela aplicação.
+
+## 26-11-2026 (arquitetura e identidade visual)
+
+### Arquitetura
+
+O Formatta seguirá o padrão MVC do Laravel, com as seguintes diretrizes:
+
+- Telas em Blade, com JavaScript puro onde houver interação (sem SPA);
+- Controllers enxutos; validação em Form Requests;
+- Regras de acesso em Policies (cada usuário acessa apenas os próprios documentos);
+- Lógica de negócio em Services (`app/Services`); a formatação ABNT ficará isolada em um serviço próprio, atrás de uma interface, para permitir a troca da biblioteca de `.docx`;
+- Enums do PHP para `source` e `status`;
+- Arquivos no storage privado do Laravel, com download protegido por rota que confere o dono do documento;
+- Processamento síncrono no MVP; filas (Jobs) só se a formatação ficar lenta;
+- Testes automatizados como parte dos critérios de pronto.
+
+**Motivo:** aproveitar as convenções do framework, manter o código organizado e permitir a evolução do projeto sem retrabalho.
+
+### Identidade visual
+
+Foi definida a identidade visual inicial, descrita em `BRAND.md`:
+
+- Símbolo "antes e depois": duas linhas, uma ondulada (documento bagunçado) e outra reta (documento formatado);
+- Nome "formatta" em minúsculas, fonte Sora, com o "tt" em azul;
+- Azul Formatta (`#2457D6`) como cor principal e azul profundo (`#12264F`) como apoio;
+- Interface em Inter.
+
+**Motivo:** o símbolo conta a história do produto (da bagunça à organização) e se diferencia de ícones que usam caixas azuis com letras.
