@@ -114,3 +114,27 @@ Foi definida a identidade visual inicial, descrita em `BRAND.md`:
 - Interface em Inter.
 
 **Motivo:** o símbolo conta a história do produto (da bagunça à organização) e se diferencia de ícones que usam caixas azuis com letras.
+
+## 29-11-2026 (ambiente de desenvolvimento)
+
+### PHP completo em vez do PHP mínimo do `php.new`
+
+O PHP instalado pelo comando `php.new` (indicado na documentação do Laravel) é uma versão mínima, que não traz o driver `pdo_pgsql`. Por isso, foi instalada a versão oficial completa do PHP para Windows, com as extensões necessárias ativadas.
+
+**Motivo:** o Laravel não consegue se conectar ao PostgreSQL sem o driver `pdo_pgsql`, e o `php.new` assume o SQLite como banco.
+
+### Laravel sem starter kit e com front-end em Blade
+
+O projeto foi criado sem *starter kit*, e o front-end usa Blade.
+
+**Motivo:** seguir a arquitetura definida (telas em Blade, sem SPA) e construir a autenticação manualmente na Sprint 2, para compreender seu funcionamento.
+
+### Node.js atualizado
+
+As ferramentas de front-end do Laravel exigem Node.js 20 ou superior, então a versão 18 foi substituída por uma versão LTS mais recente.
+
+### Arquivos de instruções para IA
+
+Os arquivos `CLAUDE.md` e `AGENTS.md`, gerados pelo instalador do Laravel (Laravel Boost), foram removidos.
+
+**Motivo:** contêm instruções para assistentes de IA que rodam comandos automaticamente, e poderiam reinstalar o PHP mínimo, desfazendo a correção do `pdo_pgsql`. Podem ser recriados no futuro, com conteúdo próprio do projeto.

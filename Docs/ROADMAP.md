@@ -34,16 +34,16 @@ Uma funcionalidade só é considerada concluída quando:
 
 ## Sprint 1 - Estrutura do Projeto e Prova de Conceito
 
-- Criar projeto Laravel
-- Configurar PostgreSQL
-- Configurar ambiente de desenvolvimento
-- Criar estrutura inicial do banco de dados
-- Configurar estrutura inicial do projeto
-- Prova de conceito da formatação de `.docx`:
-- Avaliar bibliotecas para leitura e escrita de `.docx` em PHP
-- Abrir um `.docx`, aplicar margens, fonte e espaçamento e salvar um novo arquivo
-- Registrar o resultado e a biblioteca escolhida no `DECISIONS.md`
-- Iniciar o documento de regras ABNT (`ABNT_RULES.md`), listando cada regra e o valor esperado
+- [x] Criar projeto Laravel
+- [x] Configurar PostgreSQL
+- [x] Configurar ambiente de desenvolvimento
+- [ ] Criar estrutura inicial do banco de dados
+- [ ] Configurar estrutura inicial do projeto
+- [ ] Prova de conceito da formatação de `.docx`:
+- [ ] Avaliar bibliotecas para leitura e escrita de `.docx` em PHP
+- [ ] Abrir um `.docx`, aplicar margens, fonte e espaçamento e salvar um novo arquivo
+- [ ] Registrar o resultado e a biblioteca escolhida no `DECISIONS.md`
+- [ ] Iniciar o documento de regras ABNT (`ABNT_RULES.md`), listando cada regra e o valor esperado
 
 ## Sprint 2 - Autenticação
 

@@ -2,6 +2,19 @@
 
 Este documento registra as principais alterações realizadas no projeto ao longo do seu desenvolvimento.
 
+## v0.1.0 - 29-11-2026
+
+### Adicionado
+
+- Projeto Laravel criado na raiz do repositório (front-end em Blade, sem starter kit);
+- Conexão com o PostgreSQL (banco `formatta`) e execução das migrations padrão do Laravel;
+- Ambiente de desenvolvimento configurado (PHP, Composer, Node.js e PostgreSQL);
+- Decisões do ambiente registradas no DECISIONS.md.
+
+### Removido
+
+- Arquivos `CLAUDE.md` e `AGENTS.md` gerados pelo instalador.
+
 ## v0.0.4 - 26-11-2026
 
 ### Adicionado
